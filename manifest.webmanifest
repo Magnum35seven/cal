@@ -1,1 +1,2 @@
-{"name":"Home Calendar","short_name":"Home Calendar","description":"A shared family calendar with NSW public holidays.","start_url":"./","display":"standalone","background_color":"#101b27","theme_color":"#101b27","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{"name":"Home Calendar","short_name":"Home Calendar","description":"A shared family calendar with NSW public holidays.","start_url":"./","display":"standalone","background_color":"#f1f5f4","theme_color":"#f1f5f4","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+
